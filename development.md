@@ -48,7 +48,3 @@ To compile it and generate minified versions and source maps run:
 ````sh
 grunt ripples:js
 ````
-## SASS
-
-Currently only LESS is maintained. The SASS version no longer has a maintainer (#256).
-The SASS files are in the source just in case someone wants to update the source from SASS and use these files as a base.
